@@ -19,6 +19,7 @@ from common import (FUTURE, K, OUT, PAST, RAW, RESULTS, SEED, SHELVES, read_json
 # --- parameters -------------------------------------------------------------------------------
 N_BOOT = 2000
 BASELINE = "top_sellers"
+SERVED_SLACK = 0.01   # balanced pick: lose at most 1 point of items served on validation
 # -----------------------------------------------------------------------------------------------
 
 
@@ -53,6 +54,10 @@ if __name__ == "__main__":
     # best variant of each family and the overall winner, all picked on validation
     best = table.loc[table.groupby("family")["val_complete"].idxmax()].sort_values("val_complete")
     winner = best.iloc[-1]["method"]
+    # balanced pick: the most complete baskets among shelves that serve almost as many items
+    base_val = table.set_index("method").loc[BASELINE, "val_served"]
+    ok = table[(table.val_served >= base_val - SERVED_SLACK) & (table.method != BASELINE)]
+    balanced = ok.loc[ok["val_complete"].idxmax(), "method"]
 
     rng = np.random.default_rng(SEED)
     base, win = per_basket[BASELINE], per_basket[winner]
@@ -61,7 +66,12 @@ if __name__ == "__main__":
     b_c, w_c = base["complete"].to_numpy(float), win["complete"].to_numpy(float)
     b_s, w_s = base["served"].to_numpy(float), win["served"].to_numpy(float)
     ci = lambda a: [float(np.percentile(a, 2.5)), float(np.percentile(a, 97.5))]
+    bal = per_basket[balanced]
+    l_c, l_s = bal["complete"].to_numpy(float), bal["served"].to_numpy(float)
     boot = {
+        "balanced_complete": ci(l_c[idx].mean(1)),
+        "balanced_ratio_complete": ci(l_c[idx].mean(1) / b_c[idx].mean(1)),
+        "balanced_diff_served": ci((l_s - b_s)[idx].mean(1)),
         "top_complete": ci(b_c[idx].mean(1)),
         "winner_complete": ci(w_c[idx].mean(1)),
         "diff_complete": ci((w_c - b_c)[idx].mean(1)),
@@ -92,7 +102,7 @@ if __name__ == "__main__":
 
     n_test = len(base)
     results = {
-        "K": K, "winner": winner, "test_baskets": n_test,
+        "K": K, "winner": winner, "balanced": balanced, "test_baskets": n_test,
         "table": table.round(5).to_dict("records"),
         "best_per_family": best[["method", "val_complete", "test_complete", "test_served"]]
         .round(5).to_dict("records"),
@@ -100,7 +110,7 @@ if __name__ == "__main__":
     }
     write_json(RESULTS, results)
 
-    cols = ["method", "past_complete", "val_complete", "test_complete", "test_served",
+    cols = ["method", "past_complete", "val_complete", "val_served", "test_complete", "test_served",
             "shared_with_top"]
     print(table[cols].round(4).to_string(index=False))
     t = table.set_index("method")
@@ -108,4 +118,7 @@ if __name__ == "__main__":
     print(f"test complete: top sellers {t.loc[BASELINE, 'test_complete']:.2%} "
           f"{boot['top_complete']}, winner {t.loc[winner, 'test_complete']:.2%} "
           f"{boot['winner_complete']}")
+    print(f"balanced: {balanced} complete {t.loc[balanced, 'test_complete']:.2%} "
+          f"served {t.loc[balanced, 'test_served']:.2%} {boot['balanced_ratio_complete']} "
+          f"{boot['balanced_diff_served']}")
     print(f"ratio {boot['ratio_complete']}, diff served {boot['diff_served']}")
