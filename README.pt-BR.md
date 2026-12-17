@@ -213,4 +213,4 @@ Cada script é uma etapa e só lê o que as etapas anteriores gravaram.
 - **Dados:** *The Instacart Online Grocery Shopping Dataset 2017*, acessado em https://www.instacart.com/datasets/grocery-shopping-2017, pela cópia na Hugging Face de `attik`; uso não comercial. Os dados são baixados da fonte, não redistribuídos.
 - **Solver:** [HiGHS](https://highs.dev) (Huangfu e Hall, *Mathematical Programming Computation*, 2018), pelo `highspy`.
 - **Guloso para problemas de cobertura:** Nemhauser, Wolsey e Fisher, *Mathematical Programming*, 1978.
-- **Estudos relacionados:** [basketlore](https://github.com/escudero/basketlore), que usa a mesma amostra do Instacart para regras de "comprados juntos".
+- **Estudos relacionados:** [basketlore](https://github.com/escudero/basketlore), que usa a mesma amostra do Instacart para regras de "comprados juntos", e [zerocast](https://github.com/escudero/zerocast), a outra metade da mesma votação no LinkedIn: prever as vendas do Walmart com modelos que nunca as viram.
