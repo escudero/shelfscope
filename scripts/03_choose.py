@@ -6,7 +6,7 @@
 Methods:
   top_sellers         the K most sold products (the baseline every store already uses)
   greedy_add_a{α}     greedy forward selection: add the product with the best marginal gain.
-                      Gain = baskets it completes now + α^(m-1) for each basket it brings to
+                      Gain = sum of α^(m-1) over baskets containing the product with
                       m missing items, so α = 0 counts only baskets completed right away.
   greedy_drop_p{N}    greedy backward elimination: start from the N most sold products and
                       remove, one at a time, the product whose loss breaks the fewest baskets.
@@ -41,21 +41,24 @@ def top_sellers(items, k):
 
 
 def greedy_add(A, products, k, alpha):
-    A = A.tocsc()
-    missing = np.asarray(A.sum(axis=1)).ravel().astype(float)
+    """Score each remaining product by the baskets it brings closer to completion."""
+    A = A.tocsc()  # column j lists the baskets containing product j
+    missing = np.asarray(A.sum(axis=1)).ravel()
+    popularity = A.getnnz(axis=0)
     chosen = np.zeros(A.shape[1], bool)
     picks = []
     for _ in range(k):
-        w = np.where(missing == 1, 1.0, alpha ** np.maximum(missing - 1, 0))
-        w[missing == 0] = 0.0
-        gain = A.T @ w
+        # With one missing item the credit is 1, even at alpha = 0.
+        credit = np.zeros(len(missing))
+        open_orders = missing > 0
+        credit[open_orders] = alpha ** (missing[open_orders] - 1)
+        gain = A.T @ credit
         gain[chosen] = -1
-        # ties (common when α = 0 early on) go to the product in more baskets
-        j = int(np.lexsort((-A.getnnz(axis=0), -gain))[0])
+        j = np.lexsort((-popularity, -gain))[0]
         chosen[j] = True
         picks.append(products[j])
-        rows = A.indices[A.indptr[j]:A.indptr[j + 1]]
-        missing[rows] -= 1
+        baskets = A.indices[A.indptr[j]:A.indptr[j + 1]]
+        missing[baskets] -= 1
     return np.array(picks)
 
 

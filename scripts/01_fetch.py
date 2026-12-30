@@ -5,7 +5,7 @@
 Instacart comes from a free copy on Hugging Face (the original is a Kaggle competition that needs
 an account). The 578 MB file of past orders is read only up to PRIOR_BYTES with an HTTP range
 request. The file is sorted by order id, and order ids are not in time order, so the first
-bytes are a random sample of past orders.
+bytes give an order-ID sample, not a time window.
 """
 import requests
 

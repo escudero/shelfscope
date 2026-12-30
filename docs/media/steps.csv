@@ -1,0 +1,601 @@
+method,step,product,new_orders,complete_orders
+top_sellers,1,Banana,91,91
+top_sellers,2,Bag of Organic Bananas,119,210
+top_sellers,3,Organic Strawberries,59,269
+top_sellers,4,Organic Baby Spinach,59,328
+top_sellers,5,Organic Hass Avocado,32,360
+top_sellers,6,Organic Avocado,25,385
+top_sellers,7,Large Lemon,27,412
+top_sellers,8,Strawberries,61,473
+top_sellers,9,Limes,20,493
+top_sellers,10,Organic Raspberries,26,519
+top_sellers,11,Organic Whole Milk,53,572
+top_sellers,12,Organic Yellow Onion,19,591
+top_sellers,13,Organic Garlic,14,605
+top_sellers,14,Organic Zucchini,16,621
+top_sellers,15,Organic Blueberries,54,675
+top_sellers,16,Cucumber Kirby,18,693
+top_sellers,17,Organic Fuji Apple,17,710
+top_sellers,18,Organic Lemon,21,731
+top_sellers,19,Apple Honeycrisp Organic,17,748
+top_sellers,20,Organic Grape Tomatoes,6,754
+top_sellers,21,Seedless Red Grapes,26,780
+top_sellers,22,Honeycrisp Apple,25,805
+top_sellers,23,Organic Half & Half,51,856
+top_sellers,24,Organic Cucumber,9,865
+top_sellers,25,Organic Baby Carrots,27,892
+top_sellers,26,Sparkling Water Grapefruit,22,914
+top_sellers,27,Organic Large Extra Fancy Fuji Apple,21,935
+top_sellers,28,Carrots,10,945
+top_sellers,29,Organic Gala Apples,19,964
+top_sellers,30,Organic Baby Arugula,24,988
+top_sellers,31,Yellow Onions,6,994
+top_sellers,32,Fresh Cauliflower,6,1000
+top_sellers,33,Original Hummus,7,1007
+top_sellers,34,Organic Small Bunch Celery,13,1020
+top_sellers,35,Organic Cilantro,5,1025
+top_sellers,36,Half & Half,18,1043
+top_sellers,37,Michigan Organic Kale,13,1056
+top_sellers,38,Organic Red Onion,6,1062
+top_sellers,39,Asparagus,20,1082
+top_sellers,40,Organic Tomato Cluster,21,1103
+top_sellers,41,Organic Blackberries,22,1125
+top_sellers,42,100% Whole Wheat Bread,14,1139
+top_sellers,43,Organic Whole String Cheese,10,1149
+top_sellers,44,Organic Italian Parsley Bunch,12,1161
+top_sellers,45,Organic Red Bell Pepper,8,1169
+top_sellers,46,Blueberries,16,1185
+top_sellers,47,Organic Granny Smith Apple,22,1207
+top_sellers,48,Raspberries,87,1294
+top_sellers,49,Spring Water,121,1415
+top_sellers,50,Organic Unsweetened Almond Milk,36,1451
+top_sellers,51,Organic Peeled Whole Baby Carrots,11,1462
+top_sellers,52,Red Peppers,11,1473
+top_sellers,53,Red Vine Tomato,10,1483
+top_sellers,54,Organic Garnet Sweet Potato (Yam),16,1499
+top_sellers,55,Green Bell Pepper,13,1512
+top_sellers,56,Organic Ginger Root,11,1523
+top_sellers,57,Extra Virgin Olive Oil,14,1537
+top_sellers,58,Boneless Skinless Chicken Breasts,28,1565
+top_sellers,59,Organic Kiwi,10,1575
+top_sellers,60,Hass Avocados,77,1652
+top_sellers,61,Unsweetened Almondmilk,22,1674
+top_sellers,62,Organic D'Anjou Pears,16,1690
+top_sellers,63,Small Hass Avocado,12,1702
+top_sellers,64,Organic Reduced Fat 2% Milk,27,1729
+top_sellers,65,Lime Sparkling Water,14,1743
+top_sellers,66,Bunched Cilantro,9,1752
+top_sellers,67,Grated Parmesan,15,1767
+top_sellers,68,Sparkling Natural Mineral Water,31,1798
+top_sellers,69,Uncured Genoa Salami,9,1807
+top_sellers,70,Red Onion,12,1819
+top_sellers,71,Organic Lacinato (Dinosaur) Kale,13,1832
+top_sellers,72,Organic Navel Orange,19,1851
+top_sellers,73,Jalapeno Peppers,14,1865
+top_sellers,74,Broccoli Crown,10,1875
+top_sellers,75,"Clementines, Bag",22,1897
+top_sellers,76,Large Alfresco Eggs,18,1915
+top_sellers,77,Organic Grade A Free Range Large Brown Eggs,17,1932
+top_sellers,78,Roma Tomato,12,1944
+top_sellers,79,Organic Bartlett Pear,19,1963
+top_sellers,80,Organic Black Beans,10,1973
+top_sellers,81,Orange Bell Pepper,3,1976
+top_sellers,82,Organic Broccoli,21,1997
+top_sellers,83,Whole Milk,17,2014
+top_sellers,84,2% Reduced Fat Milk,22,2036
+top_sellers,85,100% Raw Coconut Water,43,2079
+top_sellers,86,Grape White/Green Seedless,20,2099
+top_sellers,87,Shredded Parmesan,12,2111
+top_sellers,88,Organic Romaine Lettuce,15,2126
+top_sellers,89,Bartlett Pears,34,2160
+top_sellers,90,Unsweetened Original Almond Breeze Almond Milk,25,2185
+top_sellers,91,Garlic,7,2192
+top_sellers,92,Unsalted Butter,21,2213
+top_sellers,93,Soda,133,2346
+top_sellers,94,Organic Reduced Fat Milk,38,2384
+top_sellers,95,Organic Large Brown Grade AA Cage Free Eggs,9,2393
+top_sellers,96,Organic Carrot Bunch,11,2404
+top_sellers,97,Granny Smith Apples,29,2433
+top_sellers,98,Pure Irish Butter,37,2470
+top_sellers,99,Organic Sticks Low Moisture Part Skim Mozzarella String Cheese,13,2483
+top_sellers,100,Organic Spring Mix,26,2509
+top_sellers,101,Sparkling Lemon Water,19,2528
+top_sellers,102,Organic Broccoli Florets,10,2538
+top_sellers,103,Organic Russet Potato,18,2556
+top_sellers,104,Organic Baby Broccoli,22,2578
+top_sellers,105,Italian Sparkling Mineral Water,23,2601
+top_sellers,106,Feta Cheese Crumbles,10,2611
+top_sellers,107,Total 2% with Strawberry Lowfat Greek Strained Yogurt,5,2616
+top_sellers,108,Organic Whole Strawberries,8,2624
+top_sellers,109,Organic Garbanzo Beans,7,2631
+top_sellers,110,Frozen Organic Wild Blueberries,6,2637
+top_sellers,111,Whipped Cream Cheese,16,2653
+top_sellers,112,Clementines,96,2749
+top_sellers,113,Organic Extra Firm Tofu,10,2759
+top_sellers,114,Vanilla Almond Breeze Almond Milk,17,2776
+top_sellers,115,Russet Potato,12,2788
+top_sellers,116,Sharp Cheddar Cheese,5,2793
+top_sellers,117,Organic Roma Tomato,15,2808
+top_sellers,118,"Organic Red Radish, Bunch",12,2820
+top_sellers,119,Pure Sparkling Water,28,2848
+top_sellers,120,Fat Free Milk,16,2864
+top_sellers,121,Organic Roasted Turkey Breast,3,2867
+top_sellers,122,Organic Fat Free Milk,29,2896
+top_sellers,123,No Salt Added Black Beans,10,2906
+top_sellers,124,Green Beans,7,2913
+top_sellers,125,Organic Milk,24,2937
+top_sellers,126,Organic Coconut Milk,13,2950
+top_sellers,127,Total Greek Strained Yogurt,18,2968
+top_sellers,128,Romaine Hearts,29,2997
+top_sellers,129,Green Onions,7,3004
+top_sellers,130,Shredded Mild Cheddar Cheese,9,3013
+top_sellers,131,Organic Basil,8,3021
+top_sellers,132,Organic Sour Cream,5,3026
+top_sellers,133,Total 0% Nonfat Greek Yogurt,6,3032
+top_sellers,134,Ground Turkey Breast,9,3041
+top_sellers,135,100% Recycled Paper Towels,12,3053
+top_sellers,136,Unsweetened Vanilla Almond Milk,17,3070
+top_sellers,137,Red Raspberries,12,3082
+top_sellers,138,Yellow Bell Pepper,12,3094
+top_sellers,139,Honey Nut Cheerios,7,3101
+top_sellers,140,Total 0% Greek Yogurt,14,3115
+top_sellers,141,Organic Large Grade AA Brown Eggs,13,3128
+top_sellers,142,Watermelon Chunks,28,3156
+top_sellers,143,Original Orange Juice,17,3173
+top_sellers,144,Organic Celery Hearts,10,3183
+top_sellers,145,Total 2% All Natural Greek Strained Yogurt with Honey,6,3189
+top_sellers,146,Organic Hothouse Cucumbers,7,3196
+top_sellers,147,Lightly Salted Baked Snap Pea Crisps,7,3203
+top_sellers,148,Cantaloupe,9,3212
+top_sellers,149,Organic Heavy Whipping Cream,18,3230
+top_sellers,150,Organic White Onions,13,3243
+top_sellers,151,Fresh Ginger Root,10,3253
+top_sellers,152,Organic Bread with 21 Whole Grains,14,3267
+top_sellers,153,Pineapple Chunks,15,3282
+top_sellers,154,Organic Bell Pepper,9,3291
+top_sellers,155,Gala Apples,25,3316
+top_sellers,156,Organic Romaine,12,3328
+top_sellers,157,Baby Spinach,10,3338
+top_sellers,158,Organic 2% Reduced Fat Milk,14,3352
+top_sellers,159,Blackberries,50,3402
+top_sellers,160,Boneless Skinless Chicken Breast,7,3409
+top_sellers,161,Organic Bosc Pear,16,3425
+top_sellers,162,Organic Diced Tomatoes,14,3439
+top_sellers,163,Organic Green Seedless Grapes,19,3458
+top_sellers,164,Organic Unsalted Butter,13,3471
+top_sellers,165,Total 2% Lowfat Greek Strained Yogurt With Blueberry,5,3476
+top_sellers,166,Large Grapefruit,10,3486
+top_sellers,167,Sour Cream,4,3490
+top_sellers,168,Cherubs Heavenly Salad Tomatoes,6,3496
+top_sellers,169,Organic Raw Kombucha Gingerade,11,3507
+top_sellers,170,Organic Green Cabbage,16,3523
+top_sellers,171,Brussels Sprouts,11,3534
+top_sellers,172,Shredded Mozzarella,7,3541
+top_sellers,173,Creamy Almond Butter,32,3573
+top_sellers,174,Peach Pear Flavored Sparkling Water,20,3593
+top_sellers,175,Organic Yellow Peaches,6,3599
+top_sellers,176,Organic Egg Whites,17,3616
+top_sellers,177,Electrolyte Enhanced Water,31,3647
+top_sellers,178,Organic Jalapeno Pepper,9,3656
+top_sellers,179,Uncured Hickory Smoked Sunday Bacon,4,3660
+top_sellers,180,"YoKids Squeezers Organic Low-Fat Yogurt, Strawberry",8,3668
+top_sellers,181,Unsalted Pure Irish Butter,13,3681
+top_sellers,182,Marinara Sauce,10,3691
+top_sellers,183,Organic Spring Mix Salad,9,3700
+top_sellers,184,Total 2% Lowfat Greek Strained Yogurt with Peach,3,3703
+top_sellers,185,"Milk, Organic, Vitamin D",21,3724
+top_sellers,186,Organic Old Fashioned Rolled Oats,6,3730
+top_sellers,187,Organic Butternut Squash,11,3741
+top_sellers,188,Organic Frozen Peas,13,3754
+top_sellers,189,Creamy Peanut Butter,8,3762
+top_sellers,190,Organic Shredded Carrots,8,3770
+top_sellers,191,Natural Spring Water,54,3824
+top_sellers,192,Sweet Onion,6,3830
+top_sellers,193,Organic Yams,13,3843
+top_sellers,194,Organic Banana,3,3846
+top_sellers,195,Heavy Whipping Cream,9,3855
+top_sellers,196,Organic Thyme,13,3868
+top_sellers,197,Lemonade,6,3874
+top_sellers,198,Organic Leek,10,3884
+top_sellers,199,Organic Baby Rainbow Carrots,7,3891
+top_sellers,200,Organic Mint,21,3912
+greedy_add_a0.0,1,Bag of Organic Bananas,119,119
+greedy_add_a0.0,2,Soda,111,230
+greedy_add_a0.0,3,Spring Water,108,338
+greedy_add_a0.0,4,Banana,93,431
+greedy_add_a0.0,5,Zero Calorie Cola,72,503
+greedy_add_a0.0,6,Clementines,65,568
+greedy_add_a0.0,7,Strawberries,65,633
+greedy_add_a0.0,8,Organic Baby Spinach,62,695
+greedy_add_a0.0,9,Hass Avocados,66,761
+greedy_add_a0.0,10,Raspberries,64,825
+greedy_add_a0.0,11,Organic Strawberries,72,897
+greedy_add_a0.0,12,Organic Blueberries,70,967
+greedy_add_a0.0,13,Sparkling Water,61,1028
+greedy_add_a0.0,14,Drinking Water,61,1089
+greedy_add_a0.0,15,Organic Whole Milk,56,1145
+greedy_add_a0.0,16,Smartwater,55,1200
+greedy_add_a0.0,17,Organic Half & Half,54,1254
+greedy_add_a0.0,18,Sparkling Mineral Water,54,1308
+greedy_add_a0.0,19,0% Greek Strained Yogurt,57,1365
+greedy_add_a0.0,20,Trail Mix,60,1425
+greedy_add_a0.0,21,Apples,57,1482
+greedy_add_a0.0,22,Mineral Water,53,1535
+greedy_add_a0.0,23,Natural Spring Water,49,1584
+greedy_add_a0.0,24,Popcorn,49,1633
+greedy_add_a0.0,25,Extra Fancy Unsalted Mixed Nuts,48,1681
+greedy_add_a0.0,26,Baby Cucumbers,47,1728
+greedy_add_a0.0,27,Blackberries,45,1773
+greedy_add_a0.0,28,Chocolate Chip Cookies,46,1819
+greedy_add_a0.0,29,Sweet Kale Salad Mix,44,1863
+greedy_add_a0.0,30,Reduced Fat 2% Milk,44,1907
+greedy_add_a0.0,31,Crunchy Oats 'n Honey Granola Bars,47,1954
+greedy_add_a0.0,32,Organic Coconut Water,44,1998
+greedy_add_a0.0,33,Coconut Water,44,2042
+greedy_add_a0.0,34,Organic Low Fat Milk,42,2084
+greedy_add_a0.0,35,Pure Irish Butter,38,2122
+greedy_add_a0.0,36,Organic Extra Virgin Olive Oil,38,2160
+greedy_add_a0.0,37,Organic Fuji Apples,38,2198
+greedy_add_a0.0,38,Blueberries,37,2235
+greedy_add_a0.0,39,Original Beef Jerky,37,2272
+greedy_add_a0.0,40,Organic Hass Avocado,36,2308
+greedy_add_a0.0,41,Seedless Cucumbers,36,2344
+greedy_add_a0.0,42,Organic Baby Carrots,36,2380
+greedy_add_a0.0,43,Organic Simply Naked Pita Chips,37,2417
+greedy_add_a0.0,44,Fuji Apples,39,2456
+greedy_add_a0.0,45,Organic Tortilla Chips,39,2495
+greedy_add_a0.0,46,Honeycrisp Apples,36,2531
+greedy_add_a0.0,47,Mixed Fruit Fruit Snacks,37,2568
+greedy_add_a0.0,48,Whole Grain Cheddar Baked Snack Crackers,37,2605
+greedy_add_a0.0,49,Mozzarella String Cheese,37,2642
+greedy_add_a0.0,50,Half And Half Cream,37,2679
+greedy_add_a0.0,51,Fat Free Skim Milk,42,2721
+greedy_add_a0.0,52,Seedless Red Grapes,35,2756
+greedy_add_a0.0,53,Bartlett Pears,37,2793
+greedy_add_a0.0,54,Cherrios Honey Nut,35,2828
+greedy_add_a0.0,55,Pink Lady Apples,37,2865
+greedy_add_a0.0,56,Creamy Almond Butter,36,2901
+greedy_add_a0.0,57,Packaged Grape Tomatoes,36,2937
+greedy_add_a0.0,58,Sinfully Sweet Campari Tomatoes,38,2975
+greedy_add_a0.0,59,Fresh Asparagus,37,3012
+greedy_add_a0.0,60,Organic Spring Mix,36,3048
+greedy_add_a0.0,61,Romaine Hearts,36,3084
+greedy_add_a0.0,62,Green Seedless Grapes,38,3122
+greedy_add_a0.0,63,Broccoli Florettes,39,3161
+greedy_add_a0.0,64,Organic Blackberries,37,3198
+greedy_add_a0.0,65,Rainbow Bell Peppers,38,3236
+greedy_add_a0.0,66,Organic Raspberries,36,3272
+greedy_add_a0.0,67,Roasted Pine Nut Hummus,36,3308
+greedy_add_a0.0,68,Natural Artesian Water,35,3343
+greedy_add_a0.0,69,Water Mineral,35,3378
+greedy_add_a0.0,70,Leaf Spinach,34,3412
+greedy_add_a0.0,71,Original Almondmilk,34,3446
+greedy_add_a0.0,72,Sweet & Salty Nut Granola Bars Peanut,34,3480
+greedy_add_a0.0,73,Cinnamon Brown Sugar Breakfast Biscuits,35,3515
+greedy_add_a0.0,74,Cheez-It Baked Snack Crackers,35,3550
+greedy_add_a0.0,75,Pub Mix,35,3585
+greedy_add_a0.0,76,Milk Chocolate Almonds,40,3625
+greedy_add_a0.0,77,Sparkling Natural Mineral Water,35,3660
+greedy_add_a0.0,78,Dried Mangos,35,3695
+greedy_add_a0.0,79,Orange & Lemon Flavor Variety Pack Sparkling Fruit Beverage,36,3731
+greedy_add_a0.0,80,Almonds,35,3766
+greedy_add_a0.0,81,Dry Roasted Almonds,39,3805
+greedy_add_a0.0,82,Original Rice Krispies Treats,37,3842
+greedy_add_a0.0,83,Nutri Grain Bars Multi Pack,43,3885
+greedy_add_a0.0,84,Organic Unsweetened Almond Milk,36,3921
+greedy_add_a0.0,85,Granny Smith Apples,37,3958
+greedy_add_a0.0,86,Dried Mango,36,3994
+greedy_add_a0.0,87,Variety Pack,36,4030
+greedy_add_a0.0,88,Vanilla Milk Chocolate Almond Ice Cream Bars Multi-Pack,36,4066
+greedy_add_a0.0,89,Non Fat Greek Yogurt,36,4102
+greedy_add_a0.0,90,Liquid Egg Whites,36,4138
+greedy_add_a0.0,91,Gala Apples,34,4172
+greedy_add_a0.0,92,Unsweetened Vanilla Almond Breeze,34,4206
+greedy_add_a0.0,93,Frozen Organic Blueberries,34,4240
+greedy_add_a0.0,94,Red Seedless Grapes,34,4274
+greedy_add_a0.0,95,Golden Pineapple,33,4307
+greedy_add_a0.0,96,Mini Seedless Watermelon Pack,34,4341
+greedy_add_a0.0,97,Vegetable Tray With Low Fat Dressing,34,4375
+greedy_add_a0.0,98,Seedless Small Watermelon,33,4408
+greedy_add_a0.0,99,Cereal,34,4442
+greedy_add_a0.0,100,Diet,34,4476
+greedy_add_a0.0,101,Gourmet Tomato Medley,33,4509
+greedy_add_a0.0,102,Organic Animal Crackers,33,4542
+greedy_add_a0.0,103,Distilled Water,32,4574
+greedy_add_a0.0,104,Organic Chicken Stock,32,4606
+greedy_add_a0.0,105,Sea Salt Brown Rice Crackers,33,4639
+greedy_add_a0.0,106,Cheez-It Cheddar Cracker,34,4673
+greedy_add_a0.0,107,Bag of Large Lemons,34,4707
+greedy_add_a0.0,108,Hass Avocado Variety,32,4739
+greedy_add_a0.0,109,Organic Salted Butter,32,4771
+greedy_add_a0.0,110,Fully Husked & Trimmed Super Sweet Corn,32,4803
+greedy_add_a0.0,111,Raw Shrimp,33,4836
+greedy_add_a0.0,112,Chunky Guacamole,33,4869
+greedy_add_a0.0,113,Boneless Skinless Chicken Breasts,32,4901
+greedy_add_a0.0,114,Organic Crimini Mushrooms,33,4934
+greedy_add_a0.0,115,Bunny-Luv Organic Carrots,34,4968
+greedy_add_a0.0,116,Peaches,34,5002
+greedy_add_a0.0,117,Bean & Cheese Burrito,32,5034
+greedy_add_a0.0,118,Shredded Mexican Blend Cheese,32,5066
+greedy_add_a0.0,119,Organic Avocado,31,5097
+greedy_add_a0.0,120,Large Lemon,32,5129
+greedy_add_a0.0,121,Organic Broccoli,31,5160
+greedy_add_a0.0,122,Cauliflower Florets,32,5192
+greedy_add_a0.0,123,Organic Green Beans,34,5226
+greedy_add_a0.0,124,Brussels Sprouts,33,5259
+greedy_add_a0.0,125,Organic Variety Pack,32,5291
+greedy_add_a0.0,126,Creamy Peanut Butter,33,5324
+greedy_add_a0.0,127,English Muffins,32,5356
+greedy_add_a0.0,128,Oranges,33,5389
+greedy_add_a0.0,129,"Club Delight Sausage, Egg, & Cheese Sandwiches",32,5421
+greedy_add_a0.0,130,with Crispy Almonds Cereal,32,5453
+greedy_add_a0.0,131,White Multifold Towels,33,5486
+greedy_add_a0.0,132,Energy Drink,32,5518
+greedy_add_a0.0,133,Organic 2% Chocolate Milk,33,5551
+greedy_add_a0.0,134,Milk Chocolate Covered Raisins,32,5583
+greedy_add_a0.0,135,Cinnamon Toast Crunch,32,5615
+greedy_add_a0.0,136,Variety Diet Tea,33,5648
+greedy_add_a0.0,137,Peanut Milk Chocolate XXL Bag,33,5681
+greedy_add_a0.0,138,Red Delicious Apples,32,5713
+greedy_add_a0.0,139,49 Flavors Jelly Belly Jelly Beans,32,5745
+greedy_add_a0.0,140,Organic Avocados Hass Variety,31,5776
+greedy_add_a0.0,141,Fruit Snacks,31,5807
+greedy_add_a0.0,142,Honeycrisp Apple,30,5837
+greedy_add_a0.0,143,Organic Fuji Apple,30,5867
+greedy_add_a0.0,144,Organic Medium Salsa,30,5897
+greedy_add_a0.0,145,Light Semisoft Cheese,31,5928
+greedy_add_a0.0,146,Hazelnut Spread with Cocoa,30,5958
+greedy_add_a0.0,147,100% Raw Coconut Water,29,5987
+greedy_add_a0.0,148,Celery Sticks,29,6016
+greedy_add_a0.0,149,Veggie Cheese & Pretzel Snack Pac Prepacked,29,6045
+greedy_add_a0.0,150,100% Orange Juice,29,6074
+greedy_add_a0.0,151,"Sparkling Water, Bottles",29,6103
+greedy_add_a0.0,152,Sugar Snap Peas,28,6131
+greedy_add_a0.0,153,Wint-O-Green,29,6160
+greedy_add_a0.0,154,Pistachios,30,6190
+greedy_add_a0.0,155,Pulp Free Orange Juice,29,6219
+greedy_add_a0.0,156,Organic Apple Slices,29,6248
+greedy_add_a0.0,157,Pineapple Spears,29,6277
+greedy_add_a0.0,158,Extra Virgin Olive Oil,29,6306
+greedy_add_a0.0,159,Crunchy Rice Rollers,29,6335
+greedy_add_a0.0,160,Fat Free Milk,28,6363
+greedy_add_a0.0,161,Key Limes,29,6392
+greedy_add_a0.0,162,Original Popcorn,28,6420
+greedy_add_a0.0,163,Chicken Apple Sausage,28,6448
+greedy_add_a0.0,164,2% Lactose Free Milk,29,6477
+greedy_add_a0.0,165,USDA AA Extra Large Eggs,29,6506
+greedy_add_a0.0,166,Bag of Jumbo Yellow Onions,29,6535
+greedy_add_a0.0,167,Fresh Mozzarella All-Natural Sliced Cheese,30,6565
+greedy_add_a0.0,168,Organic Multigrain Bread,29,6594
+greedy_add_a0.0,169,Organic 2% Milk,30,6624
+greedy_add_a0.0,170,Meyer Lemons,28,6652
+greedy_add_a0.0,171,Grilled Chicken Strips,28,6680
+greedy_add_a0.0,172,Tall Kitchen Bag With Febreze Odor Shield,29,6709
+greedy_add_a0.0,173,Glass Cleaner,29,6738
+greedy_add_a0.0,174,Red Plastic Cups,30,6768
+greedy_add_a0.0,175,April Fresh Liquid Fabric Softener,29,6797
+greedy_add_a0.0,176,Limes,27,6824
+greedy_add_a0.0,177,Organic Reduced Fat Milk,28,6852
+greedy_add_a0.0,178,Sugar Free Energy Drink,27,6879
+greedy_add_a0.0,179,Organic Good Seed Bread,27,6906
+greedy_add_a0.0,180,Organic Blueberries Clamshell,28,6934
+greedy_add_a0.0,181,Organic Lemonade,28,6962
+greedy_add_a0.0,182,Original Orange Juice,28,6990
+greedy_add_a0.0,183,Organic Diced Tomatoes,28,7018
+greedy_add_a0.0,184,Prosciutto Di Parma,28,7046
+greedy_add_a0.0,185,Original Hawaiian Sweet Rolls,29,7075
+greedy_add_a0.0,186,Premium Grapefruit Large,28,7103
+greedy_add_a0.0,187,Pears,28,7131
+greedy_add_a0.0,188,Beefsteak Tomatoes,28,7159
+greedy_add_a0.0,189,Ginger Ale,27,7186
+greedy_add_a0.0,190,Seltzer Water,29,7215
+greedy_add_a0.0,191,Steak Strips,28,7243
+greedy_add_a0.0,192,Milk Chocolate M&Ms,28,7271
+greedy_add_a0.0,193,Aged White Cheddar Popcorn,27,7298
+greedy_add_a0.0,194,Shredded Parmigiano Reggiano,27,7325
+greedy_add_a0.0,195,Organic Turkey Breast,28,7353
+greedy_add_a0.0,196,Movie Theater Butter Microwave Popcorn,27,7380
+greedy_add_a0.0,197,Pure Clover Honey,27,7407
+greedy_add_a0.0,198,Pineapple Chunks,27,7434
+greedy_add_a0.0,199,Frozen Whole Strawberries,31,7465
+greedy_add_a0.0,200,Old Fashioned Oatmeal,27,7492
+greedy_add_a0.5,1,Bag of Organic Bananas,119,119
+greedy_add_a0.5,2,Banana,91,210
+greedy_add_a0.5,3,Organic Strawberries,59,269
+greedy_add_a0.5,4,Organic Baby Spinach,59,328
+greedy_add_a0.5,5,Soda,111,439
+greedy_add_a0.5,6,Strawberries,63,502
+greedy_add_a0.5,7,Spring Water,111,613
+greedy_add_a0.5,8,Clementines,68,681
+greedy_add_a0.5,9,Raspberries,64,745
+greedy_add_a0.5,10,Hass Avocados,76,821
+greedy_add_a0.5,11,Organic Blueberries,70,891
+greedy_add_a0.5,12,Organic Whole Milk,56,947
+greedy_add_a0.5,13,Organic Hass Avocado,35,982
+greedy_add_a0.5,14,Organic Half & Half,53,1035
+greedy_add_a0.5,15,Organic Avocado,30,1065
+greedy_add_a0.5,16,Organic Raspberries,29,1094
+greedy_add_a0.5,17,Large Lemon,28,1122
+greedy_add_a0.5,18,Trail Mix,48,1170
+greedy_add_a0.5,19,0% Greek Strained Yogurt,57,1227
+greedy_add_a0.5,20,Zero Calorie Cola,77,1304
+greedy_add_a0.5,21,Sparkling Water,64,1368
+greedy_add_a0.5,22,Limes,21,1389
+greedy_add_a0.5,23,Sparkling Mineral Water,61,1450
+greedy_add_a0.5,24,Seedless Red Grapes,26,1476
+greedy_add_a0.5,25,Apples,55,1531
+greedy_add_a0.5,26,Organic Fuji Apple,20,1551
+greedy_add_a0.5,27,Baby Cucumbers,44,1595
+greedy_add_a0.5,28,Reduced Fat 2% Milk,41,1636
+greedy_add_a0.5,29,Organic Baby Carrots,31,1667
+greedy_add_a0.5,30,Honeycrisp Apple,23,1690
+greedy_add_a0.5,31,Organic Unsweetened Almond Milk,26,1716
+greedy_add_a0.5,32,Sweet Kale Salad Mix,44,1760
+greedy_add_a0.5,33,Blackberries,44,1804
+greedy_add_a0.5,34,Blueberries,34,1838
+greedy_add_a0.5,35,Extra Fancy Unsalted Mixed Nuts,47,1885
+greedy_add_a0.5,36,Organic Blackberries,33,1918
+greedy_add_a0.5,37,Smartwater,59,1977
+greedy_add_a0.5,38,Pure Irish Butter,38,2015
+greedy_add_a0.5,39,Sparkling Water Grapefruit,21,2036
+greedy_add_a0.5,40,Sparkling Natural Mineral Water,29,2065
+greedy_add_a0.5,41,Natural Spring Water,50,2115
+greedy_add_a0.5,42,Organic Yellow Onion,24,2139
+greedy_add_a0.5,43,Popcorn,51,2190
+greedy_add_a0.5,44,Drinking Water,72,2262
+greedy_add_a0.5,45,Organic Lemon,22,2284
+greedy_add_a0.5,46,Half & Half,20,2304
+greedy_add_a0.5,47,Apple Honeycrisp Organic,20,2324
+greedy_add_a0.5,48,Organic Zucchini,20,2344
+greedy_add_a0.5,49,Cucumber Kirby,23,2367
+greedy_add_a0.5,50,Seedless Cucumbers,35,2402
+greedy_add_a0.5,51,Packaged Grape Tomatoes,30,2432
+greedy_add_a0.5,52,Organic Spring Mix,29,2461
+greedy_add_a0.5,53,Organic Large Extra Fancy Fuji Apple,22,2483
+greedy_add_a0.5,54,Crunchy Oats 'n Honey Granola Bars,50,2533
+greedy_add_a0.5,55,Chocolate Chip Cookies,48,2581
+greedy_add_a0.5,56,Mineral Water,59,2640
+greedy_add_a0.5,57,Bartlett Pears,42,2682
+greedy_add_a0.5,58,Organic Garlic,17,2699
+greedy_add_a0.5,59,Organic Low Fat Milk,45,2744
+greedy_add_a0.5,60,Organic Tortilla Chips,31,2775
+greedy_add_a0.5,61,100% Raw Coconut Water,28,2803
+greedy_add_a0.5,62,Organic Gala Apples,27,2830
+greedy_add_a0.5,63,Organic Reduced Fat 2% Milk,25,2855
+greedy_add_a0.5,64,Asparagus,19,2874
+greedy_add_a0.5,65,Organic Baby Arugula,26,2900
+greedy_add_a0.5,66,Organic Simply Naked Pita Chips,41,2941
+greedy_add_a0.5,67,Whole Milk,17,2958
+greedy_add_a0.5,68,Boneless Skinless Chicken Breasts,29,2987
+greedy_add_a0.5,69,Romaine Hearts,32,3019
+greedy_add_a0.5,70,Rainbow Bell Peppers,30,3049
+greedy_add_a0.5,71,Granny Smith Apples,29,3078
+greedy_add_a0.5,72,Sinfully Sweet Campari Tomatoes,35,3113
+greedy_add_a0.5,73,Creamy Almond Butter,31,3144
+greedy_add_a0.5,74,Organic Fuji Apples,46,3190
+greedy_add_a0.5,75,Organic Extra Virgin Olive Oil,45,3235
+greedy_add_a0.5,76,Unsweetened Almondmilk,20,3255
+greedy_add_a0.5,77,Organic Granny Smith Apple,25,3280
+greedy_add_a0.5,78,Coconut Water,48,3328
+greedy_add_a0.5,79,Extra Virgin Olive Oil,22,3350
+greedy_add_a0.5,80,Organic Grape Tomatoes,11,3361
+greedy_add_a0.5,81,Honeycrisp Apples,43,3404
+greedy_add_a0.5,82,Michigan Organic Kale,17,3421
+greedy_add_a0.5,83,Organic Coconut Water,50,3471
+greedy_add_a0.5,84,Organic Cucumber,17,3488
+greedy_add_a0.5,85,Organic Reduced Fat Milk,28,3516
+greedy_add_a0.5,86,Organic Tomato Cluster,19,3535
+greedy_add_a0.5,87,Carrots,15,3550
+greedy_add_a0.5,88,Green Seedless Grapes,31,3581
+greedy_add_a0.5,89,Mozzarella String Cheese,41,3622
+greedy_add_a0.5,90,Original Beef Jerky,43,3665
+greedy_add_a0.5,91,Mixed Fruit Fruit Snacks,40,3705
+greedy_add_a0.5,92,Gala Apples,27,3732
+greedy_add_a0.5,93,Fat Free Skim Milk,38,3770
+greedy_add_a0.5,94,Half And Half Cream,53,3823
+greedy_add_a0.5,95,Fuji Apples,51,3874
+greedy_add_a0.5,96,Broccoli Florettes,37,3911
+greedy_add_a0.5,97,Roasted Pine Nut Hummus,38,3949
+greedy_add_a0.5,98,Cherrios Honey Nut,40,3989
+greedy_add_a0.5,99,Pink Lady Apples,49,4038
+greedy_add_a0.5,100,Fresh Asparagus,45,4083
+greedy_add_a0.5,101,Whole Grain Cheddar Baked Snack Crackers,45,4128
+greedy_add_a0.5,102,Unsweetened Original Almond Breeze Almond Milk,24,4152
+greedy_add_a0.5,103,Natural Artesian Water,38,4190
+greedy_add_a0.5,104,Organic Small Bunch Celery,12,4202
+greedy_add_a0.5,105,Organic Broccoli,27,4229
+greedy_add_a0.5,106,100% Whole Wheat Bread,14,4243
+greedy_add_a0.5,107,Original Hummus,10,4253
+greedy_add_a0.5,108,2% Reduced Fat Milk,24,4277
+greedy_add_a0.5,109,Fat Free Milk,26,4303
+greedy_add_a0.5,110,Fresh Cauliflower,13,4316
+greedy_add_a0.5,111,"Clementines, Bag",26,4342
+greedy_add_a0.5,112,Lime Sparkling Water,14,4356
+greedy_add_a0.5,113,Organic Navel Orange,20,4376
+greedy_add_a0.5,114,Large Alfresco Eggs,19,4395
+greedy_add_a0.5,115,Organic Italian Parsley Bunch,13,4408
+greedy_add_a0.5,116,Pure Sparkling Water,19,4427
+greedy_add_a0.5,117,Sparkling Lemon Water,23,4450
+greedy_add_a0.5,118,Distilled Water,35,4485
+greedy_add_a0.5,119,Organic Ginger Root,12,4497
+greedy_add_a0.5,120,Organic Cilantro,11,4508
+greedy_add_a0.5,121,Organic Garnet Sweet Potato (Yam),19,4527
+greedy_add_a0.5,122,Organic D'Anjou Pears,20,4547
+greedy_add_a0.5,123,Milk Chocolate Almonds,30,4577
+greedy_add_a0.5,124,Organic Red Onion,8,4585
+greedy_add_a0.5,125,Electrolyte Enhanced Water,24,4609
+greedy_add_a0.5,126,Yellow Onions,14,4623
+greedy_add_a0.5,127,Red Vine Tomato,12,4635
+greedy_add_a0.5,128,Organic Fat Free Milk,26,4661
+greedy_add_a0.5,129,Grape White/Green Seedless,22,4683
+greedy_add_a0.5,130,Italian Sparkling Mineral Water,22,4705
+greedy_add_a0.5,131,Organic Lacinato (Dinosaur) Kale,13,4718
+greedy_add_a0.5,132,Small Hass Avocado,15,4733
+greedy_add_a0.5,133,Organic Grade A Free Range Large Brown Eggs,17,4750
+greedy_add_a0.5,134,Organic Kiwi,12,4762
+greedy_add_a0.5,135,Organic Peeled Whole Baby Carrots,16,4778
+greedy_add_a0.5,136,Watermelon Chunks,25,4803
+greedy_add_a0.5,137,Organic Bartlett Pear,22,4825
+greedy_add_a0.5,138,Organic Milk,19,4844
+greedy_add_a0.5,139,Organic Whole String Cheese,13,4857
+greedy_add_a0.5,140,Red Peppers,13,4870
+greedy_add_a0.5,141,Seedless Small Watermelon,29,4899
+greedy_add_a0.5,142,Organic Red Bell Pepper,14,4913
+greedy_add_a0.5,143,Green Bell Pepper,15,4928
+greedy_add_a0.5,144,Organic Large Brown Grade AA Cage Free Eggs,12,4940
+greedy_add_a0.5,145,Almonds,33,4973
+greedy_add_a0.5,146,Sweet & Salty Nut Granola Bars Peanut,39,5012
+greedy_add_a0.5,147,Pub Mix,43,5055
+greedy_add_a0.5,148,Cereal,27,5082
+greedy_add_a0.5,149,Non Fat Greek Yogurt,32,5114
+greedy_add_a0.5,150,Original Almondmilk,38,5152
+greedy_add_a0.5,151,Unsalted Butter,21,5173
+greedy_add_a0.5,152,Organic Romaine Lettuce,18,5191
+greedy_add_a0.5,153,Organic Baby Broccoli,21,5212
+greedy_add_a0.5,154,Grated Parmesan,17,5229
+greedy_add_a0.5,155,Leaf Spinach,38,5267
+greedy_add_a0.5,156,Brussels Sprouts,25,5292
+greedy_add_a0.5,157,Frozen Organic Blueberries,35,5327
+greedy_add_a0.5,158,Red Seedless Grapes,40,5367
+greedy_add_a0.5,159,Total 0% Greek Yogurt,17,5384
+greedy_add_a0.5,160,Vanilla Almond Breeze Almond Milk,19,5403
+greedy_add_a0.5,161,Gourmet Tomato Medley,33,5436
+greedy_add_a0.5,162,Organic Broccoli Florets,14,5450
+greedy_add_a0.5,163,Water,26,5476
+greedy_add_a0.5,164,Organic Chicken Stock,31,5507
+greedy_add_a0.5,165,Vanilla Milk Chocolate Almond Ice Cream Bars Multi-Pack,39,5546
+greedy_add_a0.5,166,Orange & Lemon Flavor Variety Pack Sparkling Fruit Beverage,39,5585
+greedy_add_a0.5,167,Original Rice Krispies Treats,34,5619
+greedy_add_a0.5,168,Nutri Grain Bars Multi Pack,41,5660
+greedy_add_a0.5,169,Golden Pineapple,34,5694
+greedy_add_a0.5,170,Organic Salted Butter,28,5722
+greedy_add_a0.5,171,Creamy Peanut Butter,26,5748
+greedy_add_a0.5,172,Mini Seedless Watermelon Pack,37,5785
+greedy_add_a0.5,173,Unsweetened Vanilla Almond Breeze,39,5824
+greedy_add_a0.5,174,Original Orange Juice,24,5848
+greedy_add_a0.5,175,Dried Mango,37,5885
+greedy_add_a0.5,176,Roma Tomato,16,5901
+greedy_add_a0.5,177,Bunched Cilantro,11,5912
+greedy_add_a0.5,178,Organic 2% Reduced Fat Milk,18,5930
+greedy_add_a0.5,179,Jalapeno Peppers,17,5947
+greedy_add_a0.5,180,Broccoli Crown,13,5960
+greedy_add_a0.5,181,Liquid Egg Whites,41,6001
+greedy_add_a0.5,182,Dried Mangos,39,6040
+greedy_add_a0.5,183,Dry Roasted Almonds,46,6086
+greedy_add_a0.5,184,Unsweetened Vanilla Almond Milk,17,6103
+greedy_add_a0.5,185,Total Greek Strained Yogurt,18,6121
+greedy_add_a0.5,186,Red Onion,13,6134
+greedy_add_a0.5,187,Organic Russet Potato,20,6154
+greedy_add_a0.5,188,Uncured Genoa Salami,14,6168
+greedy_add_a0.5,189,Cinnamon Brown Sugar Breakfast Biscuits,46,6214
+greedy_add_a0.5,190,Cheez-It Baked Snack Crackers,42,6256
+greedy_add_a0.5,191,Cauliflower Florets,35,6291
+greedy_add_a0.5,192,Peach Pear Flavored Sparkling Water,21,6312
+greedy_add_a0.5,193,Cheez-It Cheddar Cracker,28,6340
+greedy_add_a0.5,194,Variety Pack,40,6380
+greedy_add_a0.5,195,Natural Artisan Water,29,6409
+greedy_add_a0.5,196,100% Recycled Paper Towels,14,6423
+greedy_add_a0.5,197,"Milk, Organic, Vitamin D",15,6438
+greedy_add_a0.5,198,Water Mineral,46,6484
+greedy_add_a0.5,199,Organic Heavy Whipping Cream,19,6503
+greedy_add_a0.5,200,Organic Roma Tomato,17,6520

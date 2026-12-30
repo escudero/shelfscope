@@ -1,0 +1,357 @@
+product_id,product,past_orders,top_sellers,milp_p4000,greedy_add_a0.5
+24852,Banana,22325,True,True,True
+13176,Bag of Organic Bananas,17865,True,True,True
+21137,Organic Strawberries,12384,True,True,True
+21903,Organic Baby Spinach,11346,True,True,True
+47209,Organic Hass Avocado,10011,True,True,True
+47766,Organic Avocado,8173,True,True,True
+47626,Large Lemon,7110,True,True,True
+16797,Strawberries,6673,True,True,True
+26209,Limes,6585,True,True,True
+27966,Organic Raspberries,6405,True,True,True
+27845,Organic Whole Milk,6374,True,True,True
+22935,Organic Yellow Onion,5182,True,False,True
+24964,Organic Garlic,5095,True,False,True
+45007,Organic Zucchini,4954,True,False,True
+39275,Organic Blueberries,4729,True,True,True
+49683,Cucumber Kirby,4495,True,False,True
+28204,Organic Fuji Apple,4212,True,True,True
+5876,Organic Lemon,4124,True,False,True
+8277,Apple Honeycrisp Organic,3956,True,False,True
+40706,Organic Grape Tomatoes,3934,True,False,True
+4920,Seedless Red Grapes,3847,True,True,True
+45066,Honeycrisp Apple,3753,True,True,True
+49235,Organic Half & Half,3731,True,True,True
+30391,Organic Cucumber,3695,True,False,True
+42265,Organic Baby Carrots,3585,True,True,True
+44632,Sparkling Water Grapefruit,3529,True,False,True
+19057,Organic Large Extra Fancy Fuji Apple,3499,True,False,True
+17794,Carrots,3480,True,False,True
+37646,Organic Gala Apples,3457,True,False,True
+21616,Organic Baby Arugula,3400,True,False,True
+4605,Yellow Onions,3398,True,False,True
+27104,Fresh Cauliflower,3329,True,False,True
+30489,Original Hummus,3329,True,False,True
+44359,Organic Small Bunch Celery,3258,True,False,True
+31717,Organic Cilantro,3229,True,False,True
+27086,Half & Half,3160,True,False,True
+28985,Michigan Organic Kale,3153,True,False,True
+8518,Organic Red Onion,3097,True,False,True
+46979,Asparagus,3084,True,False,True
+41950,Organic Tomato Cluster,3023,True,False,True
+26604,Organic Blackberries,2914,True,True,True
+5077,100% Whole Wheat Bread,2869,True,False,True
+22035,Organic Whole String Cheese,2795,True,False,True
+34126,Organic Italian Parsley Bunch,2782,True,False,True
+10749,Organic Red Bell Pepper,2710,True,False,True
+9076,Blueberries,2706,True,True,True
+39877,Organic Granny Smith Apple,2682,True,False,True
+43352,Raspberries,2640,True,True,True
+19660,Spring Water,2618,True,True,True
+35951,Organic Unsweetened Almond Milk,2603,True,True,True
+43961,Organic Peeled Whole Baby Carrots,2595,True,False,True
+24184,Red Peppers,2587,True,False,True
+34969,Red Vine Tomato,2517,True,False,True
+48679,Organic Garnet Sweet Potato (Yam),2496,True,False,True
+21938,Green Bell Pepper,2495,True,False,True
+46667,Organic Ginger Root,2472,True,False,True
+31506,Extra Virgin Olive Oil,2379,True,True,True
+25890,Boneless Skinless Chicken Breasts,2370,True,True,True
+39928,Organic Kiwi,2344,True,False,True
+12341,Hass Avocados,2342,True,True,True
+22825,Organic D'Anjou Pears,2334,True,False,True
+24838,Unsweetened Almondmilk,2334,True,False,True
+5450,Small Hass Avocado,2288,True,False,True
+5785,Organic Reduced Fat 2% Milk,2262,True,False,True
+35221,Lime Sparkling Water,2182,True,False,True
+28842,Bunched Cilantro,2176,True,False,True
+33731,Grated Parmesan,2145,True,False,True
+33198,Sparkling Natural Mineral Water,2020,True,True,True
+44142,Red Onion,2005,True,False,True
+27344,Uncured Genoa Salami,2005,True,False,True
+27521,Organic Lacinato (Dinosaur) Kale,1983,True,False,True
+8174,Organic Navel Orange,1980,True,False,True
+20114,Jalapeno Peppers,1942,True,False,True
+8424,Broccoli Crown,1939,True,False,True
+28199,"Clementines, Bag",1899,True,False,True
+11520,Large Alfresco Eggs,1891,True,False,True
+18465,Organic Grade A Free Range Large Brown Eggs,1867,True,False,True
+29487,Roma Tomato,1838,True,False,True
+43122,Organic Bartlett Pear,1834,True,False,True
+27156,Organic Black Beans,1812,True,False,False
+15290,Orange Bell Pepper,1807,True,False,False
+9839,Organic Broccoli,1806,True,True,True
+4210,Whole Milk,1788,True,False,True
+23909,2% Reduced Fat Milk,1766,True,False,True
+3957,100% Raw Coconut Water,1759,True,True,True
+46906,Grape White/Green Seedless,1738,True,False,True
+4799,Shredded Parmesan,1733,True,False,False
+41220,Organic Romaine Lettuce,1730,True,False,True
+41787,Bartlett Pears,1719,True,True,True
+47144,Unsweetened Original Almond Breeze Almond Milk,1710,True,False,True
+34358,Garlic,1697,True,False,False
+42736,Unsalted Butter,1692,True,False,True
+196,Soda,1686,True,True,True
+38689,Organic Reduced Fat Milk,1657,True,True,True
+30233,Organic Large Brown Grade AA Cage Free Eggs,1633,True,False,True
+16759,Organic Carrot Bunch,1632,True,False,False
+9387,Granny Smith Apples,1621,True,True,True
+33000,Pure Irish Butter,1605,True,True,True
+7781,Organic Sticks Low Moisture Part Skim Mozzarella String Cheese,1577,True,False,False
+37687,Organic Spring Mix,1576,True,True,True
+21709,Sparkling Lemon Water,1554,True,False,True
+20995,Organic Broccoli Florets,1549,True,False,True
+34243,Organic Baby Broccoli,1525,True,False,True
+19678,Organic Russet Potato,1525,True,False,True
+5479,Italian Sparkling Mineral Water,1520,True,False,True
+40604,Feta Cheese Crumbles,1492,True,False,False
+33754,Total 2% with Strawberry Lowfat Greek Strained Yogurt,1490,True,False,False
+24489,Organic Whole Strawberries,1483,True,False,False
+42768,Organic Garbanzo Beans,1464,True,False,False
+17948,Frozen Organic Wild Blueberries,1448,True,False,False
+42828,Whipped Cream Cheese,1439,True,False,False
+6184,Clementines,1426,True,True,True
+42585,Organic Extra Firm Tofu,1409,True,False,False
+432,Vanilla Almond Breeze Almond Milk,1394,True,False,True
+8193,Russet Potato,1391,True,False,False
+16185,Sharp Cheddar Cheese,1388,True,False,False
+26369,Organic Roma Tomato,1381,True,False,True
+21405,"Organic Red Radish, Bunch",1362,True,False,False
+14947,Pure Sparkling Water,1360,True,False,True
+19348,Fat Free Milk,1356,True,True,True
+22963,Organic Roasted Turkey Breast,1347,True,False,False
+36011,Organic Fat Free Milk,1295,True,False,True
+28849,No Salt Added Black Beans,1289,True,False,False
+14992,Green Beans,1281,True,False,False
+25659,Organic Coconut Milk,1280,True,False,False
+1463,Organic Milk,1280,True,False,True
+39475,Total Greek Strained Yogurt,1277,True,False,True
+32689,Romaine Hearts,1274,True,True,True
+5025,Green Onions,1268,True,False,False
+31343,Shredded Mild Cheddar Cheese,1261,True,False,False
+43789,Organic Basil,1254,True,False,False
+42701,Organic Sour Cream,1249,True,False,False
+46676,Total 0% Nonfat Greek Yogurt,1249,True,False,False
+38293,Ground Turkey Breast,1248,True,False,False
+8021,100% Recycled Paper Towels,1245,True,False,True
+43295,Unsweetened Vanilla Almond Milk,1238,True,False,True
+11777,Red Raspberries,1226,True,False,False
+2295,Yellow Bell Pepper,1193,True,False,False
+41844,Honey Nut Cheerios,1191,True,False,False
+20842,Total 0% Greek Yogurt,1186,True,False,True
+32655,Organic Large Grade AA Brown Eggs,1180,True,False,False
+5212,Watermelon Chunks,1177,True,False,True
+25146,Original Orange Juice,1156,True,True,True
+10246,Organic Celery Hearts,1150,True,False,False
+18523,Total 2% All Natural Greek Strained Yogurt with Honey,1148,True,False,False
+36695,Organic Hothouse Cucumbers,1145,True,False,False
+13870,Lightly Salted Baked Snap Pea Crisps,1137,True,False,False
+260,Cantaloupe,1133,True,False,False
+18531,Organic Heavy Whipping Cream,1128,True,False,True
+38383,Organic White Onions,1127,True,False,False
+31553,Fresh Ginger Root,1110,True,False,False
+18362,Organic Bread with 21 Whole Grains,1106,True,False,False
+46802,Pineapple Chunks,1102,True,True,False
+43768,Organic Bell Pepper,1098,True,False,False
+39408,Gala Apples,1086,True,True,True
+24830,Organic Romaine,1085,True,False,False
+11182,Baby Spinach,1084,True,False,False
+1940,Organic 2% Reduced Fat Milk,1083,True,False,True
+21288,Blackberries,1074,True,True,True
+6046,Boneless Skinless Chicken Breast,1069,True,False,False
+46969,Organic Bosc Pear,1056,True,False,False
+890,Organic Diced Tomatoes,1054,True,True,False
+38777,Organic Green Seedless Grapes,1045,True,False,False
+7948,Organic Unsalted Butter,1032,True,False,False
+4957,Total 2% Lowfat Greek Strained Yogurt With Blueberry,1027,True,False,False
+38456,Large Grapefruit,1024,True,False,False
+23734,Sour Cream,1019,True,False,False
+43772,Cherubs Heavenly Salad Tomatoes,1018,True,False,False
+30776,Organic Raw Kombucha Gingerade,1007,True,False,False
+47734,Organic Green Cabbage,1006,True,False,False
+44683,Brussels Sprouts,1004,True,True,True
+29987,Shredded Mozzarella,993,True,False,False
+30450,Creamy Almond Butter,990,True,True,True
+26620,Peach Pear Flavored Sparkling Water,989,True,False,True
+38159,Organic Yellow Peaches,984,True,False,False
+33120,Organic Egg Whites,979,True,False,False
+26165,Electrolyte Enhanced Water,974,True,False,True
+35939,Organic Jalapeno Pepper,969,True,False,False
+47672,Uncured Hickory Smoked Sunday Bacon,962,True,False,False
+17600,"YoKids Squeezers Organic Low-Fat Yogurt, Strawberry",960,True,False,False
+2078,Unsalted Pure Irish Butter,958,True,False,False
+23375,Marinara Sauce,950,True,False,False
+44910,Organic Spring Mix Salad,946,True,False,False
+33787,Total 2% Lowfat Greek Strained Yogurt with Peach,945,True,False,False
+29447,"Milk, Organic, Vitamin D",940,True,False,True
+44422,Organic Old Fashioned Rolled Oats,936,True,False,False
+19048,Organic Butternut Squash,934,True,False,False
+14678,Organic Frozen Peas,931,True,False,False
+16953,Creamy Peanut Butter,926,True,True,True
+28289,Organic Shredded Carrots,924,True,False,False
+8859,Natural Spring Water,923,True,True,True
+48364,Sweet Onion,922,True,False,False
+37067,Organic Banana,919,True,False,False
+16349,Organic Yams,919,True,False,False
+44987,Heavy Whipping Cream,916,True,False,False
+39812,Organic Thyme,916,True,False,False
+41290,Lemonade,912,True,False,False
+32864,Organic Baby Rainbow Carrots,909,True,False,False
+23165,Organic Leek,909,True,False,False
+13984,Organic Mint,907,True,False,False
+43154,Sparkling Mineral Water,880,False,True,True
+32478,Reduced Fat 2% Milk,771,False,True,True
+33768,Sinfully Sweet Campari Tomatoes,725,False,True,True
+8571,Baby Cucumbers,707,False,True,True
+13535,Organic Medium Salsa,696,False,True,False
+25588,Seedless Small Watermelon,692,False,True,True
+23288,Distilled Water,690,False,True,True
+651,Organic Salted Butter,678,False,True,True
+35561,Organic Tortilla Chips,678,False,True,True
+37710,Trail Mix,660,False,True,True
+40199,Chocolate Chip Cookies,656,False,True,True
+14233,Natural Artesian Water,654,False,True,True
+38928,0% Greek Strained Yogurt,639,False,True,True
+30827,Seedless Cucumbers,636,False,True,True
+19691,Green Seedless Grapes,616,False,True,True
+25466,Water,616,False,False,True
+12916,Ginger Ale,599,False,True,False
+13575,Apples,597,False,True,True
+5258,Sparkling Water,594,False,True,True
+30720,Sugar Snap Peas,594,False,True,False
+21195,Organic Extra Virgin Olive Oil,589,False,True,True
+17122,Honeycrisp Apples,581,False,True,True
+2855,Organic Good Seed Bread,579,False,True,False
+20955,Cereal,577,False,True,True
+8048,Packaged Grape Tomatoes,571,False,True,True
+21386,Smartwater,543,False,True,True
+1194,Natural Artisan Water,539,False,False,True
+38768,Sweet Kale Salad Mix,534,False,True,True
+5769,Organic Chicken Stock,532,False,True,True
+21292,Rainbow Bell Peppers,517,False,True,True
+21573,Roasted Pine Nut Hummus,516,False,True,True
+32403,Fat Free Skim Milk,482,False,True,True
+3298,Mozzarella String Cheese,467,False,True,True
+9755,Original Popcorn,465,False,True,False
+26348,Mixed Fruit Fruit Snacks,462,False,True,True
+5161,Dried Mango,460,False,True,True
+39108,Pulp Free Orange Juice,460,False,True,False
+31651,Extra Fancy Unsalted Mixed Nuts,455,False,True,True
+32303,Red Seedless Grapes,438,False,True,True
+26317,Organic Lemonade,414,False,True,False
+46149,Zero Calorie Cola,408,False,True,True
+41400,Crunchy Oats 'n Honey Granola Bars,403,False,True,True
+11759,Organic Simply Naked Pita Chips,396,False,True,True
+14715,Coconut Water,391,False,True,True
+20940,Organic Low Fat Milk,381,False,True,True
+39922,Celery Sticks,364,False,True,False
+46061,Popcorn,363,False,True,True
+31759,Cherrios Honey Nut,354,False,True,True
+5068,Cauliflower Florets,352,False,True,True
+7131,Light Semisoft Cheese,347,False,True,False
+32455,Whole Grain Cheddar Baked Snack Crackers,346,False,True,True
+4724,Broccoli Florettes,338,False,True,True
+12427,Original Beef Jerky,324,False,True,True
+10473,Half And Half Cream,319,False,True,True
+15200,Organic Green Beans,317,False,True,False
+31805,Gourmet Tomato Medley,308,False,True,True
+26914,Bean & Cheese Burrito,307,False,True,False
+17902,Liquid Egg Whites,305,False,True,True
+42803,Organic Apple Slices,304,False,True,False
+10326,Organic Fuji Apples,302,False,True,True
+16283,Fresh Asparagus,297,False,True,True
+4149,Frozen Organic Blueberries,279,False,True,True
+22802,Mineral Water,277,False,True,True
+41276,Energy Drink,276,False,True,False
+3265,Mini Seedless Watermelon Pack,272,False,True,True
+40939,Drinking Water,269,False,True,True
+18023,Organic Coconut Water,268,False,True,True
+3798,Pink Lady Apples,259,False,True,True
+15541,Original Almondmilk,254,False,True,True
+39657,Milk Chocolate Almonds,241,False,True,True
+47402,Fuji Apples,234,False,True,True
+29223,Golden Pineapple,226,False,True,True
+13424,Almonds,209,False,True,True
+116,English Muffins,208,False,True,False
+11365,Leaf Spinach,207,False,True,True
+11266,Dried Mangos,205,False,True,True
+17207,Non Fat Greek Yogurt,205,False,True,True
+130,Vanilla Milk Chocolate Almond Ice Cream Bars Multi-Pack,203,False,True,True
+22362,Original Rice Krispies Treats,201,False,True,True
+21572,Cheez-It Cheddar Cracker,196,False,True,True
+42500,Orange & Lemon Flavor Variety Pack Sparkling Fruit Beverage,193,False,True,True
+7862,Raw Shrimp,190,False,True,False
+36472,Nutri Grain Bars Multi Pack,188,False,True,True
+13914,Cheez-It Baked Snack Crackers,187,False,True,True
+46562,Sweet & Salty Nut Granola Bars Peanut,187,False,True,True
+28413,Bunny-Luv Organic Carrots,186,False,True,False
+48812,Variety Pack,186,False,True,True
+13042,with Crispy Almonds Cereal,183,False,True,False
+17313,Hass Avocado Variety,182,False,True,False
+45051,Pub Mix,181,False,True,True
+8803,Fully Husked & Trimmed Super Sweet Corn,175,False,True,False
+31102,Sugar Free Energy Drink,175,False,True,False
+30591,Cinnamon Brown Sugar Breakfast Biscuits,174,False,True,True
+35652,Prosciutto Di Parma,171,False,True,False
+12078,Shredded Mexican Blend Cheese,168,False,True,False
+19887,Unsweetened Vanilla Almond Breeze,167,False,True,True
+13259,Organic Variety Pack,164,False,True,False
+33147,Organic Crimini Mushrooms,163,False,True,False
+48142,Diet,161,False,True,False
+42282,Bag of Jumbo Yellow Onions,160,False,True,False
+40120,Organic Multigrain Bread,157,False,True,False
+33081,Chicken Apple Sausage,156,False,True,False
+13032,Cinnamon Toast Crunch,154,False,True,False
+16974,Sea Salt Brown Rice Crackers,151,False,True,False
+37919,Organic 2% Chocolate Milk,150,False,True,False
+10509,Organic Animal Crackers,146,False,True,False
+8953,Key Limes,143,False,True,False
+24135,Oranges,142,False,True,False
+9434,Bag of Large Lemons,136,False,True,False
+10441,Dry Roasted Almonds,136,False,True,True
+7987,Hazelnut Spread with Cocoa,134,False,True,False
+46931,Peaches,127,False,True,False
+2433,Meyer Lemons,126,False,True,False
+8843,Milk Chocolate Covered Raisins,125,False,True,False
+39001,Organic Avocados Hass Variety,124,False,True,False
+21769,Chunky Guacamole,121,False,True,False
+26088,Aged White Cheddar Popcorn,119,False,True,False
+35269,Vegetable Tray With Low Fat Dressing,119,False,True,False
+30633,Veggie Cheese & Pretzel Snack Pac Prepacked,119,False,True,False
+43739,Variety Diet Tea,118,False,True,False
+35470,Water Mineral,115,False,True,True
+23423,Original Hawaiian Sweet Rolls,113,False,True,False
+16732,Peanut Milk Chocolate XXL Bag,113,False,True,False
+31422,100% Orange Juice,111,False,True,False
+31985,Beefsteak Tomatoes,111,False,True,False
+15772,Pineapple Spears,109,False,True,False
+12899,Fresh Mozzarella All-Natural Sliced Cheese,107,False,True,False
+39534,Grilled Chicken Strips,106,False,True,False
+32079,Shredded Parmigiano Reggiano,106,False,True,False
+22507,Premium Grapefruit Large,104,False,True,False
+10258,Pistachios,103,False,True,False
+20518,"Club Delight Sausage, Egg, & Cheese Sandwiches",101,False,True,False
+19828,Red Delicious Apples,100,False,True,False
+19767,Old Fashioned Oatmeal,99,False,True,False
+9358,April Fresh Liquid Fabric Softener,94,False,True,False
+35886,Organic Blueberries Clamshell,93,False,True,False
+27839,49 Flavors Jelly Belly Jelly Beans,92,False,True,False
+44172,Movie Theater Butter Microwave Popcorn,92,False,True,False
+38300,Tall Kitchen Bag With Febreze Odor Shield,92,False,True,False
+36051,Glass Cleaner,91,False,True,False
+26900,USDA AA Extra Large Eggs,90,False,True,False
+45004,White Multifold Towels,88,False,True,False
+40969,Pure Clover Honey,87,False,True,False
+39863,Organic 2% Milk,86,False,True,False
+1729,2% Lactose Free Milk,85,False,True,False
+4938,Steak Strips,84,False,True,False
+15680,Red Plastic Cups,83,False,True,False
+17924,Seltzer Water,82,False,True,False
+7249,Crunchy Rice Rollers,80,False,True,False
+22046,Frozen Whole Strawberries,80,False,True,False
+21873,Fruit Snacks,80,False,True,False
+33783,Pears,76,False,True,False
+43721,Wint-O-Green,76,False,True,False
+45128,Milk Chocolate M&Ms,73,False,True,False
+14419,Fresh Scent Laundry Detergent,70,False,True,False
+11885,"Sparkling Water, Bottles",66,False,True,False
